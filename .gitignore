@@ -1,0 +1,19 @@
+cd ~/Desktop/project1712/court-info-system
+cat > .gitignore <<'EOF'
+# Maven
+target/
+*.exec
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Логи
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+EOF
